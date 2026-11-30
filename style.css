@@ -6,8 +6,8 @@
 }
 
 @font-face {
-  font-family: "Ioskeley Mono";
-  src: url("/fonts/IoskeleyMono-Medium.woff2") format("woff2");
+  font-family: "Geist Mono";
+  src: url("/fonts/GeistMono-Medium.woff2") format("woff2");
   font-weight: 500;
   font-display: swap;
 }
@@ -182,7 +182,7 @@ a:focus-visible, .theme-picker:focus-visible, .project-toggle:focus-visible {
   border-inline-start: 2px solid transparent;
   padding: .2rem .6rem;
   color: var(--muted);
-  font-family: "Ioskeley Mono", ui-monospace, monospace;
+  font-family: "Geist Mono", ui-monospace, monospace;
   font-size: .875rem;
   font-weight: 500;
   line-height: 1.65;
