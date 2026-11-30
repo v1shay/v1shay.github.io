@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .disc { fill: #137960; }
+    @media (prefers-color-scheme: dark) { .disc { fill: #56dfb3; } }
+  </style>
+  <mask id="cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+    <circle r="30" cx="32" cy="32" fill="#fff"/>
+    <path fill="#000" fill-rule="evenodd" transform="translate(9.6 12.4) scale(.7)" d="M2 8h10l10.5 27L33 8h10l19 40H51l-4.5-10h-16L26 48h-8.5L2 8Zm31 22h10l-5-11.5L33 30Z"/>
+  </mask>
+  <circle class="disc" r="30" cx="32" cy="32" mask="url(#cutout)"/>
+</svg>
